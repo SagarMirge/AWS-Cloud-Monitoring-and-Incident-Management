@@ -1,0 +1,7 @@
+2026-12-20T09:00:00Z INFO application started
+2026-12-20T09:01:12Z INFO health check passed
+2026-12-20T09:03:44Z WARNING response time above demo threshold
+2026-12-20T09:04:02Z ERROR sample database connection timeout
+2026-12-20T09:04:10Z INFO retry scheduled
+2026-12-20T09:05:15Z ERROR sample dependency unavailable
+2026-12-20T09:06:00Z INFO service recovered
