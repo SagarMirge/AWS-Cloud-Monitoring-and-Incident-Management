@@ -107,7 +107,6 @@ and documented incident response procedures appropriate to your organization.
 "I built a learning project to practice cloud operations. It checks Linux host health,
 analyzes application logs, demonstrates CloudWatch alerting for EC2 CPU utilization,
 and uses Terraform and Jenkins to illustrate repeatable infrastructure and delivery
-workflows. I used the sample logs to practice identifying and documenting issues."
 
 ## Important
 
