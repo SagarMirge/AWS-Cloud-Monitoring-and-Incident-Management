@@ -13,10 +13,6 @@ infrastructure as code, and CI/CD fundamentals.
 - **Jenkins**: illustrative pipeline for validation and deployment steps.
 - **Docker**: optional containerized sample app.
 
-> Learning/demo project. Review costs, security, IAM permissions, and regional availability
-> before deploying anything in AWS. The Terraform example intentionally uses an existing
-> security group and subnet; it does not open inbound ports or create public access.
-
 ## Repository layout
 
 ```text
@@ -85,31 +81,3 @@ terraform plan
 ```
 
 Only run `terraform apply` if you understand the resources and possible charges.
-Destroy resources you created when finished: `terraform destroy`.
-
-The EC2 example uses an existing security group. Ensure that it follows least-privilege
-rules and does not expose SSH or application ports to the whole internet.
-
-## Jenkins
-
-The `Jenkinsfile` demonstrates a basic pipeline: checkout, syntax checks, Docker build,
-and a placeholder deployment stage. Configure credentials and a real deployment target
-inside Jenkins before enabling deployment. Never commit secrets, access keys, or tokens.
-
-## CloudWatch
-
-The Terraform example creates a CPU utilization alarm for the EC2 instance.
-For a real environment, add operational dashboards, log collection, notification routing,
-and documented incident response procedures appropriate to your organization.
-
-## Suggested interview explanation
-
-"I built a learning project to practice cloud operations. It checks Linux host health,
-analyzes application logs, demonstrates CloudWatch alerting for EC2 CPU utilization,
-and uses Terraform and Jenkins to illustrate repeatable infrastructure and delivery
-
-## Important
-
-Do not describe this as production experience or claim an uptime/SLA result unless you
-have actually measured it in a real environment. Update this README with screenshots,
-test results, and the exact steps you personally completed.
